@@ -8,7 +8,7 @@ To develop a sensor application to use the sensor manager class to identify and 
 Android Studio(Min.required Giraffe)
 
 ## ALGORITHM:
-
+ 
 Step 1: Open Android Stdio and then click on File -> New -> New project.
 
 Step 2: Then type the Application name as Sensor and click Next. 
